@@ -2,11 +2,11 @@
 
 > **Pareja dueña:** P2 · Ángel Manuel Ferrer Álvarez y Miguel Regidor García
 >
-> Esta carpeta la mantiene solo la pareja dueña. Lo que se decida aquí **prevalece** sobre la propuesta inicial de [CLAUDE.md](https://github.com/PadelCloud/frontend/blob/main/CLAUDE.md#p2--clubespistas).
+> Esta carpeta la mantiene solo la pareja dueña. Lo que se decida aquí **prevalece** sobre la propuesta inicial de [CLAUDE.md](https://github.com/PadelCloud/docs/blob/main/CLAUDE.md#p2--clubespistas).
 
 ## 1. Propuesta inicial
 
-Punto de partida: [CLAUDE.md](https://github.com/PadelCloud/frontend/blob/main/CLAUDE.md#p2--clubespistas). Resume aquí lo que se acepta tal cual y lo que se quiere cambiar.
+Punto de partida: [CLAUDE.md](https://github.com/PadelCloud/docs/blob/main/CLAUDE.md#p2--clubespistas). Resume aquí lo que se acepta tal cual y lo que se quiere cambiar.
 
 ## 2. Decisiones tomadas
 

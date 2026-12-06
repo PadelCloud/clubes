@@ -10,5 +10,5 @@ Pareja: Ángel Manuel Ferrer Álvarez (`angelmanuelferrer`) · Miguel Regidor Ga
 | `pricing/` | Especificación de Sphere, SPACE y nombres exactos de funcionalidades y límites |
 | `docs/clubes/` | Decisiones, entrega y ficha de las APIs externas |
 
-- Contexto común del proyecto y contratos: [CLAUDE.md](https://github.com/PadelCloud/frontend/blob/main/CLAUDE.md) y [docs/entregas](https://github.com/PadelCloud/frontend/tree/main/docs/entregas/01-diseno) en el repo `frontend`.
+- Contexto común del proyecto y contratos: [CLAUDE.md](https://github.com/PadelCloud/docs/blob/main/CLAUDE.md) y [entregas](https://github.com/PadelCloud/docs/tree/main/entregas/01-diseno) en el repo [docs](https://github.com/PadelCloud/docs).
 - Pantallas del frontend de esta pareja: [frontend/src/features/clubes](https://github.com/PadelCloud/frontend/tree/main/src/features/clubes).
